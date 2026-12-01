@@ -1,0 +1,32 @@
+## .NET / 构建产物
+bin/
+obj/
+publish/
+publish-fd/
+dist/
+*.user
+*.suo
+*.userprefs
+.vs/
+.vscode/
+
+## 安装器构建产物
+Installer/bin/
+Installer/obj/
+
+## 系统 / 临时文件
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+## 交付二进制（Release 中单独上传）
+*.exe
+*.msi
+*.msix
+*.appx
+
+## 注意：Assets/logos/ 与 Assets/app.ico 是源码资源，需提交
+!Assets/*.ico
+!Assets/*.png
+!Assets/logos/*.png
